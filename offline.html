@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline - CMAPAC</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: "Courier New", Courier, monospace;
+      background: linear-gradient(160deg, #1a0d2e 0%, #0d0714 60%, #000000 100%);
+      color: #f2eaff;
+      text-align: center;
+    }
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 28px;
+      margin: 0 0 12px;
+    }
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #d8c5f0;
+      max-width: 460px;
+      margin: 0 auto 22px;
+    }
+    button {
+      font-family: inherit;
+      font-size: 16px;
+      background: #2d1b47;
+      border: 0.5px solid #c084fc;
+      color: #e9d5ff;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #c084fc;
+      color: #1a0d2e;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>You're offline</h1>
+    <p>This page hasn't been saved on your device yet. Pages you've opened before still work offline. Connect to the internet to load this one.</p>
+    <button onclick="location.reload()">Try again</button>
+  </main>
+</body>
+</html>
